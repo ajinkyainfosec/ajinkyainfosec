@@ -27,14 +27,28 @@
 
 ## About Me
 
-I'm a **Cybersecurity Professional and Full-Stack Developer** based in Pune, India, pursuing my B.E. in Computer Science & Engineering at Sinhgad Institute of Technology & Science (CGPA: 8.07).
+## Hi, I'm Ajinkya 👋
 
-My work sits at the intersection of **offense and defense** — I study how attackers think, then build systems that stop them. From deploying production-grade intrusion detection systems to competing in CTF challenges, I'm driven by one goal: understanding and eliminating risk before adversaries exploit it.
+**System Administrator Intern @ I Knowledge Factory (IKF)** | Cybersecurity | Full-Stack Developer
+📍 Pune, India
 
-- 🎯 **Focus:** Blue Team Operations ·Penetration Testing · SIEM · Threat Detection 
-- 🔭 **Exploring:** Cloud Security (AWS/Azure) · AI-driven Threat Detection · Mobile Pentesting
-- 🏆 **Active on TryHackMe** — consistently solving real-world attack/defense scenarios
-- 🤝 **Open to:** Collaborations · Bug Bounty · Security Research · CTF Teams
+I work where offense meets defense: I study how attackers think, then help build and secure systems that stop them. I'm pursuing my B.E. in Computer Science & Engineering at Sinhgad Institute of Technology & Science (CGPA: 8.07).
+
+### 💼 What I do at IKF
+- 🖥️ Manage Linux servers (Plesk), host websites (IIS), and configure DNS
+- 📊 Monitor system health and security with Datadog, Wazuh, Prometheus, and Grafana
+- 🔥 Support Sophos Firewall configuration to reduce external threat exposure
+- 🩹 Patch operating systems and applications to close vulnerability windows
+- 💾 Manage backups for reliable data recovery
+- 📧 Administer Microsoft 365 users and mailboxes
+
+### 🔐 Beyond the day job
+- Deploying production-grade intrusion detection systems
+- Competing in CTF challenges
+- Building skills in SIEM-based threat monitoring, OSINT, and vulnerability assessment
+
+### 🎯 My goal
+To move deeper into security operations and help organizations understand and eliminate risk before adversaries exploit it.
 
 ---
 

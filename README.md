@@ -82,7 +82,7 @@ A practical lab for developing skills in endpoint monitoring, centralized log co
 
 - TryHackMe — Cyber Security 101 learning path completed.
 - ISC2 Certified in Cybersecurity (CC) — training completed.
-- Microsoft Azure Fundamentals (AZ-900) — training completed.
+- Microsoft Azure Fundamentals (AZ-900) — Certification Completed.
 
 ## Learn with Ajinkya
 
